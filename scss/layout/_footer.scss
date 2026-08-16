@@ -1,0 +1,145 @@
+.site-footer {
+  margin: 2.2rem auto; // 2.2rem top/bottom, auto left/right centers it if max-width is set
+  padding: 2rem;      // Optional internal spacing
+
+  &__newsletter {
+    // Styles for newsletter section
+    margin-bottom: 2rem;
+  }
+
+  &__bottom {
+    // Styles for links grid
+    display: grid;
+    gap: 2rem;
+  }
+}
+
+.site-footer__newsletter {
+  background-color: $color-black;
+  color: $color-white;
+  border-radius: $radius-medium;
+  padding: 40px;
+  margin: 3rem;
+    
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.site-footer__newsletter-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  max-width: 320px;
+}
+
+.site-footer__newsletter-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.site-footer__newsletter-input {
+  padding: 12px 20px;
+  border-radius: $radius-large;
+  border: 1px solid $color-border;
+  min-width: 280px;
+}
+
+.site-footer__bottom {
+  padding-block: 40px;
+  border-top: 1px solid $color-border;
+
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr 1fr;
+  gap: 20px;
+}
+
+.site-footer__brand {
+  max-width: 260px;
+}
+
+.site-footer__logo {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  display: block;
+}
+
+.site-footer__description {
+  color: $color-text-muted;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.site-footer__socials {
+  display: flex;
+  gap: 10px;
+}
+
+.site-footer__social-link {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: $color-black;
+  color: $color-white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.site-footer__heading {
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 16px;
+}
+
+.site-footer__link {
+  display: block;
+  color: $color-text-muted;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.site-footer__copyright-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+
+  padding-block: 20px;
+  color: $color-text-muted;
+  font-size: 14px;
+}
+
+.site-footer__payments {
+  display: flex;
+  gap: 10px;
+}
+
+@media (max-width: 768px) {
+  .site-footer__newsletter {
+    flex-direction: column;
+    text-align: center;
+    padding: 24px;
+  }
+
+  .site-footer__newsletter-form {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .site-footer__newsletter-input {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .site-footer__bottom {
+    grid-template-columns: 1fr 1fr;
+  }
+}

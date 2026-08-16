@@ -1,0 +1,25 @@
+.btn {
+  display: inline-block;
+  padding: 16px 54px;
+  border-radius: $radius-large;
+
+  color: $color-black;
+  background-color: $color-white;
+
+  font-size: 16px;
+  font-weight: 700;
+  text-align: center;
+  &--hero {
+    background-color: $color-black;
+    color: $color-white;
+    @media (min-width: 768px) {
+      width: auto;
+    }
+  }
+}
+
+.btn--outline {
+  background-color: transparent;
+  color: $color-black;
+  border: 1px solid $color-border;
+}

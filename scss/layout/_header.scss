@@ -1,0 +1,174 @@
+.site-header {
+  border-bottom: 1px solid $color-border;
+}
+
+.site-header__container {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+
+  min-height: 80px;
+}
+
+.site-header__menu-button {
+  display: none;
+
+  background: transparent;
+  font-size: 22px;
+}
+
+.site-header__logo {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.site-header__navigation {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.site-header__link {
+  font-size: 15px;
+}
+
+.site-header__search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  flex: 1;
+  max-width: 500px;
+  margin-inline: auto;
+  padding: 12px 20px;
+
+  background-color: $color-background-light;
+  border-radius: $radius-large;
+}
+
+.site-header__search-icon {
+  color: $color-text-muted;
+}
+
+.site-header__search-input {
+  flex: 1;
+  border: none;
+  background: transparent;
+}
+
+.site-header__search-input::placeholder {
+  color: $color-text-muted;
+}
+
+.site-header__actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.site-header__action {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 20px;
+}
+
+.announcement-bar {
+  position: relative;
+
+  min-height: 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 6px 40px;
+
+  background-color: $color-black;
+  color: $color-white;
+
+  font-size: 14px;
+  text-align: center;
+
+  &__text {
+    margin: 0;
+  }
+
+  &__link {
+    text-decoration: underline;
+  }
+
+  &__close {
+    position: absolute;
+    right: 20px;
+    height: 20px;
+    width: 20px;
+    color: $color-white;
+    background: transparent;
+
+    font-size: 16px;
+    line-height: 1;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .announcement-bar {
+    min-height: 28px;
+
+    padding-inline: 35px;
+
+    font-size: 9px;
+
+    &__close {
+      right: 12px;
+      font-size: 14px;
+    }
+  }
+
+  .site-header {
+
+    &__container {
+      min-height: 60px;
+      gap: 15px;
+    }
+
+    &__menu-button {
+      display: block;
+    }
+
+    &__navigation {
+      display: none;
+    }
+
+    &__navigation--open {
+      display: flex;
+      flex-direction: column;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      padding: 20px;
+      background-color: $color-white;
+      border-bottom: 1px solid $color-border;
+      z-index: 10;
+    }
+
+    &__search {
+      width: auto;
+      margin-left: auto;
+      padding: 0;
+
+      background-color: transparent;
+    }
+
+    &__search-input {
+      display: none;
+    }
+
+    &__action {
+      font-size: 18px;
+    }
+  }
+}

@@ -1,0 +1,35 @@
+.form__group {
+  margin-bottom: 20px;
+}
+
+.form__label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.form__input {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: $radius-medium;
+  border: 1px solid $color-border;
+  background-color: $color-background-light;
+}
+
+.form__input--error {
+  border-color: #ff3333;
+}
+
+.form__error {
+  display: block;
+  margin-top: 6px;
+  font-size: 13px;
+  color: #ff3333;
+  min-height: 16px;
+}
+
+.form__submit {
+  width: 100%;
+  margin-top: 10px;
+}

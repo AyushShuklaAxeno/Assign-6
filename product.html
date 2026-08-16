@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOP.CO — Product</title>
+    <link rel="stylesheet" href="./scss/main.css">
+</head>
+
+<body class="product-page">
+
+    <div class="announcement-bar">
+        <p class="announcement-bar__text">
+            Sign up and get 20% off to your first order.
+            <a href="#" class="announcement-bar__link">Sign Up Now</a>
+        </p>
+        <button type="button" class="announcement-bar__close">×</button>
+    </div>
+
+    <header class="site-header">
+        <div class="site-header__container site-container">
+            <button type="button" class="site-header__menu-button">☰</button>
+
+            <a href="./index.html" class="site-header__logo">SHOP.CO</a>
+
+            <nav class="site-header__navigation">
+                <a href="#" class="site-header__link">Shop</a>
+                <a href="#" class="site-header__link">On Sale</a>
+                <a href="#" class="site-header__link">New Arrivals</a>
+                <a href="#" class="site-header__link">Brands</a>
+            </nav>
+
+            <div class="site-header__search">
+                <span class="site-header__search-icon">⌕</span>
+                <input type="search" class="site-header__search-input" placeholder="Search for products...">
+            </div>
+
+            <div class="site-header__actions">
+                <a href="./cart.html" class="site-header__action">
+                    🛒 <span id="cart-count">0</span>
+                </a>
+                <a href="./login.html" class="site-header__action">◎</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-page site-container">
+
+        <nav class="breadcrumb">
+            <a href="./index.html" class="breadcrumb__link">Home</a> &gt;
+            <a href="#" class="breadcrumb__link">Shop</a> &gt;
+            <a href="#" class="breadcrumb__link">Men</a> &gt;
+            <span class="breadcrumb__current">T-shirts</span>
+        </nav>
+
+        <section class="product">
+            <div class="product-gallery">
+                <div class="product-gallery__thumbnails" id="product-thumbnails"></div>
+                <div class="product-gallery__main">
+                    <img src="" alt="" id="product-main-image" class="product-gallery__main-image">
+                </div>
+            </div>
+
+            <div class="product-info">
+                <h1 class="product-info__title" id="product-title"></h1>
+
+                <p class="product-info__rating">
+                    <span class="product-info__stars" id="product-stars"></span>
+                    <span id="product-rating-value"></span>
+                </p>
+
+                <div class="product-info__price-row" id="product-price-row"></div>
+
+                <p class="product-info__description" id="product-description"></p>
+
+                <div class="product-info__section">
+                    <p class="product-info__section-label">Select Colors</p>
+                    <div class="product-info__colors" id="product-colors"></div>
+                </div>
+
+                <div class="product-info__section">
+                    <p class="product-info__section-label">Choose Size</p>
+                    <div class="product-info__sizes" id="product-sizes"></div>
+                </div>
+
+                <div class="product-info__actions">
+                    <div class="product-info__quantity">
+                        <button type="button" class="product-info__quantity-button" id="product-quantity-decrease">−</button>
+                        <span class="product-info__quantity-value" id="product-quantity-value">1</span>
+                        <button type="button" class="product-info__quantity-button" id="product-quantity-increase">+</button>
+                    </div>
+
+                    <button type="button" class="btn btn--hero" id="add-to-cart-button">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="product-tabs">
+            <div class="product-tabs__list">
+                <button type="button" class="product-tabs__button" data-tab-target="tab-details">Product Details</button>
+                <button type="button" class="product-tabs__button product-tabs__button--active" data-tab-target="tab-reviews">Rating &amp; Reviews</button>
+                <button type="button" class="product-tabs__button" data-tab-target="tab-faqs">FAQs</button>
+            </div>
+
+            <div class="product-tabs__panel" id="tab-details">
+                <p class="product-info__description" id="product-description-tab-copy">
+                    Crafted from soft, breathable fabric for everyday comfort and style.
+                </p>
+            </div>
+
+            <div class="product-tabs__panel product-tabs__panel--active" id="tab-reviews">
+                <div class="reviews__header">
+                    <p class="reviews__count">
+                        All Reviews <span id="reviews-count"></span>
+                    </p>
+                </div>
+
+                <div class="reviews__grid" id="reviews-grid"></div>
+
+                <div class="reviews__footer">
+                    <button type="button" class="btn btn--outline" id="load-more-reviews">Load More Reviews</button>
+                </div>
+            </div>
+
+            <div class="product-tabs__panel" id="tab-faqs">
+                <div id="faq-list"></div>
+            </div>
+        </section>
+
+        <section class="related-products">
+            <h2 class="section-heading">You Might Also Like</h2>
+            <div class="product-section__grid" id="related-products-grid"></div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer site-container">
+        <div class="site-footer__newsletter">
+            <h2 class="site-footer__newsletter-title">Stay Upto Date About Our Latest Offers</h2>
+            <form class="site-footer__newsletter-form">
+                <input type="email" id="newsletter-email" class="site-footer__newsletter-input" placeholder="Enter your email address">
+                <button type="submit" class="btn">Subscribe to Newsletter</button>
+            </form>
+        </div>
+
+        <div class="site-footer__bottom">
+            <div class="site-footer__brand">
+                <span class="site-footer__logo">SHOP.CO</span>
+                <p class="site-footer__description">
+                    We have clothes that suit your style and which you're proud to wear. From women to men.
+                </p>
+                <div class="site-footer__socials">
+                    <a href="#" class="site-footer__social-link">X</a>
+                    <a href="#" class="site-footer__social-link">f</a>
+                    <a href="#" class="site-footer__social-link">ig</a>
+                </div>
+            </div>
+
+            <nav>
+                <h3 class="site-footer__heading">Company</h3>
+                <a href="#" class="site-footer__link">About</a>
+                <a href="#" class="site-footer__link">Features</a>
+                <a href="#" class="site-footer__link">Works</a>
+                <a href="#" class="site-footer__link">Career</a>
+            </nav>
+
+            <nav>
+                <h3 class="site-footer__heading">Help</h3>
+                <a href="#" class="site-footer__link">Customer Support</a>
+                <a href="#" class="site-footer__link">Delivery Details</a>
+                <a href="#" class="site-footer__link">Terms &amp; Conditions</a>
+                <a href="#" class="site-footer__link">Privacy Policy</a>
+            </nav>
+
+            <nav>
+                <h3 class="site-footer__heading">FAQ</h3>
+                <a href="#" class="site-footer__link">Account</a>
+                <a href="#" class="site-footer__link">Manage Deliveries</a>
+                <a href="#" class="site-footer__link">Orders</a>
+                <a href="#" class="site-footer__link">Payments</a>
+            </nav>
+
+            <nav>
+                <h3 class="site-footer__heading">Resources</h3>
+                <a href="#" class="site-footer__link">Free eBooks</a>
+                <a href="#" class="site-footer__link">Development Tutorial</a>
+                <a href="#" class="site-footer__link">How to - Blog</a>
+                <a href="#" class="site-footer__link">Youtube Playlist</a>
+            </nav>
+        </div>
+
+        <div class="site-footer__copyright-row">
+            <p>Shop.co © 2000-2023, All Rights Reserved</p>
+            <div class="site-footer__payments">
+                <span>Visa</span>
+                <span>Mastercard</span>
+                <span>PayPal</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./js/storage.js" defer></script>
+    <script src="./js/auth.js" defer></script>
+    <script src="./js/cart.js" defer></script>
+    <script src="./js/products.js" defer></script>
+    <script src="./js/reviews.js" defer></script>
+    <script src="./js/home.js" defer></script>
+    <script src="./js/product-details.js" defer></script>
+    <script src="./js/main.js" defer></script>
+</body>
+</html>

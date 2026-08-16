@@ -1,0 +1,13 @@
+body {
+  font-family: $font-family-main;
+  color: $color-text;
+  background-color: $color-background;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+}
+
+p {
+  line-height: 1.5;
+}

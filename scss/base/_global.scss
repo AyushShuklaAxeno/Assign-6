@@ -1,0 +1,18 @@
+body {
+  overflow-x: hidden;
+}
+
+.site-container {
+  width: min(100%, $site-max-width);
+  margin-inline: auto;
+  padding: 1.8rem;
+}
+
+.section-heading {
+  margin-bottom: 30px;
+
+  text-align: center;
+  font-size: 32px;
+  line-height: 1.1;
+  text-transform: uppercase;
+}

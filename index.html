@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOP.CO</title>
+    <link rel="stylesheet" href="./scss/main.css">
+</head>
+
+<body class="home-page">
+
+    <div class="announcement-bar">
+        <p class="announcement-bar__text">
+            Sign up and get 20% off to your first order.
+            <a href="#" class="announcement-bar__link">Sign Up Now</a>
+        </p>
+        <button type="button" class="announcement-bar__close">×</button>
+    </div>
+
+    <header class="site-header">
+        <div class="site-header__container site-container">
+            <button type="button" class="site-header__menu-button">☰</button>
+
+            <a href="./index.html" class="site-header__logo">SHOP.CO</a>
+
+            <nav class="site-header__navigation">
+                <a href="#" class="site-header__link">Shop</a>
+                <a href="#" class="site-header__link">On Sale</a>
+                <a href="#" class="site-header__link">New Arrivals</a>
+                <a href="#" class="site-header__link">Brands</a>
+            </nav>
+
+            <div class="site-header__search">
+                <span class="site-header__search-icon">⌕</span>
+                <input type="search" class="site-header__search-input" placeholder="Search for products...">
+            </div>
+
+            <div class="site-header__actions">
+                <a href="./cart.html" class="site-header__action">🛒</a>
+                <a href="./login.html" class="site-header__action">◎</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-page">
+
+        <section class="hero site-container">
+            <div class="hero__content">
+                <h1 class="hero__title">Find Clothes That Matches Your Style</h1>
+                <p class="hero__description">
+                    Browse through our diverse range of meticulously crafted garments, designed to bring
+                    out your individuality and cater to your sense of style.
+                </p>
+                <a href="#new-arrivals-grid" class="btn btn--hero">Shop Now</a>
+
+                <div class="hero__stats">
+                    <div class="hero__stat">
+                        <p class="hero__stat-number">200+</p>
+                        <p class="hero__stat-label">International Brands</p>
+                    </div>
+                    <div class="hero__stat">
+                        <p class="hero__stat-number">2,000+</p>
+                        <p class="hero__stat-label">High-Quality Products</p>
+                    </div>
+                    <div class="hero__stat">
+                        <p class="hero__stat-number">30,000+</p>
+                        <p class="hero__stat-label">Happy Customers</p>
+                    </div>
+                </div>
+            </div>
+
+            <img src="./assets/images/hero.png" alt="Models wearing SHOP.CO clothing" class="hero__image">
+        </section>
+
+        <section class="brands">
+            <div class="brands__list site-container">
+                <span class="brands__item">VERSACE</span>
+                <span class="brands__item">ZARA</span>
+                <span class="brands__item">GUCCI</span>
+                <span class="brands__item">PRADA</span>
+                <span class="brands__item">Calvin Klein</span>
+            </div>
+        </section>
+
+        <section class="product-section site-container" id="new-arrivals">
+            <h2 class="section-heading">New Arrivals</h2>
+            <div class="product-section__grid" id="new-arrivals-grid"></div>
+            <div class="product-section__footer">
+                <a href="#" class="btn btn--outline">View All</a>
+            </div>
+        </section>
+
+        <section class="product-section site-container" id="top-selling">
+            <h2 class="section-heading">Top Selling</h2>
+            <div class="product-section__grid" id="top-selling-grid"></div>
+            <div class="product-section__footer">
+                <a href="#" class="btn btn--outline">View All</a>
+            </div>
+        </section>
+
+        <section class="dress-style site-container">
+            <h2 class="section-heading">Browse By Dress Style</h2>
+            <div class="dress-style__grid">
+                <article class="dress-style__item">
+                    <span class="dress-style__label">Casual</span>
+                    <img src="./assets/images/style-casual.png" alt="Casual style" class="dress-style__image">
+                </article>
+                <article class="dress-style__item">
+                    <span class="dress-style__label">Formal</span>
+                    <img src="./assets/images/style-formal.png" alt="Formal style" class="dress-style__image">
+                </article>
+                <article class="dress-style__item">
+                    <span class="dress-style__label">Party</span>
+                    <img src="./assets/images/style-party.png" alt="Party style" class="dress-style__image">
+                </article>
+                <article class="dress-style__item">
+                    <span class="dress-style__label">Gym</span>
+                    <img src="./assets/images/style-gym.png" alt="Gym style" class="dress-style__image">
+                </article>
+            </div>
+        </section>
+
+        <section class="testimonials site-container">
+            <div class="testimonials__header">
+                <h2 class="section-heading">Our Happy Customers</h2>
+                <div class="testimonials__nav">
+                    <button type="button" class="testimonials__nav-button">←</button>
+                    <button type="button" class="testimonials__nav-button">→</button>
+                </div>
+            </div>
+
+            <div class="testimonials__list">
+                <article class="testimonials__card">
+                    <p class="testimonials__stars">★★★★★</p>
+                    <p class="testimonials__name">Sarah M.</p>
+                    <p class="testimonials__text">
+                        I'm blown away by the quality and style of the clothes I received from Shop.co.
+                    </p>
+                </article>
+                <article class="testimonials__card">
+                    <p class="testimonials__stars">★★★★★</p>
+                    <p class="testimonials__name">Alex K.</p>
+                    <p class="testimonials__text">
+                        Finding clothes that match my personal style used to be a challenge until I found Shop.co.
+                    </p>
+                </article>
+                <article class="testimonials__card">
+                    <p class="testimonials__stars">★★★★★</p>
+                    <p class="testimonials__name">James L.</p>
+                    <p class="testimonials__text">
+                        As someone who's always on the lookout for unique pieces, I'm thrilled to have found Shop.co.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer site-container">
+        <div class="site-footer__newsletter">
+            <h2 class="site-footer__newsletter-title">Stay Upto Date About Our Latest Offers</h2>
+            <form class="site-footer__newsletter-form">
+                <input type="email" id="newsletter-email" class="site-footer__newsletter-input" placeholder="Enter your email address">
+                <button type="submit" class="btn">Subscribe to Newsletter</button>
+            </form>
+        </div>
+
+        <div class="site-footer__bottom">
+            <div class="site-footer__brand">
+                <span class="site-footer__logo">SHOP.CO</span>
+                <p class="site-footer__description">
+                    We have clothes that suit your style and which you're proud to wear. From women to men.
+                </p>
+                <div class="site-footer__socials">
+                    <a href="#" class="site-footer__social-link">X</a>
+                    <a href="#" class="site-footer__social-link">f</a>
+                    <a href="#" class="site-footer__social-link">ig</a>
+                </div>
+            </div>
+
+            <nav>
+                <h3 class="site-footer__heading">Company</h3>
+                <a href="#" class="site-footer__link">About</a>
+                <a href="#" class="site-footer__link">Features</a>
+                <a href="#" class="site-footer__link">Works</a>
+                <a href="#" class="site-footer__link">Career</a>
+            </nav>
+
+            <nav>
+                <h3 class="site-footer__heading">Help</h3>
+                <a href="#" class="site-footer__link">Customer Support</a>
+                <a href="#" class="site-footer__link">Delivery Details</a>
+                <a href="#" class="site-footer__link">Terms &amp; Conditions</a>
+                <a href="#" class="site-footer__link">Privacy Policy</a>
+            </nav>
+
+            <nav>
+                <h3 class="site-footer__heading">FAQ</h3>
+                <a href="#" class="site-footer__link">Account</a>
+                <a href="#" class="site-footer__link">Manage Deliveries</a>
+                <a href="#" class="site-footer__link">Orders</a>
+                <a href="#" class="site-footer__link">Payments</a>
+            </nav>
+
+            <nav>
+                <h3 class="site-footer__heading">Resources</h3>
+                <a href="#" class="site-footer__link">Free eBooks</a>
+                <a href="#" class="site-footer__link">Development Tutorial</a>
+                <a href="#" class="site-footer__link">How to - Blog</a>
+                <a href="#" class="site-footer__link">Youtube Playlist</a>
+            </nav>
+        </div>
+
+        <div class="site-footer__copyright-row">
+            <p>Shop.co © 2000-2023, All Rights Reserved</p>
+            <div class="site-footer__payments">
+                <span>Visa</span>
+                <span>Mastercard</span>
+                <span>PayPal</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./js/storage.js" defer></script>
+    <script src="./js/auth.js" defer></script>
+    <script src="./js/cart.js" defer></script>  
+    <script src="./js/products.js" defer></script>
+    <script src="./js/home.js" defer></script>
+    <script src="./js/main.js" defer></script>
+</body>
+</html>
