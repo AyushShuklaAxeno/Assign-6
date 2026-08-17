@@ -18,14 +18,14 @@
 }
 
 .form__input--error {
-  border-color: #ff3333;
+  border-color: $color-alert;
 }
 
 .form__error {
   display: block;
   margin-top: 6px;
   font-size: 13px;
-  color: #ff3333;
+  color:$color-alert;
   min-height: 16px;
 }
 

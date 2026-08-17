@@ -13,7 +13,7 @@
     <div class="announcement-bar">
         <p class="announcement-bar__text">
             Sign up and get 20% off to your first order.
-            <a href="#" class="announcement-bar__link">Sign Up Now</a>
+            <a href="./login.html" class="announcement-bar__link">Sign Up Now</a>
         </p>
         <button type="button" class="announcement-bar__close">×</button>
     </div>
@@ -37,8 +37,12 @@
             </div>
 
             <div class="site-header__actions">
-                <a href="./cart.html" class="site-header__action">🛒</a>
-                <a href="./login.html" class="site-header__action">◎</a>
+                <a href="./cart.html" class="site-header__action">
+                    <img src="./assets/icons/cart.png" alt="cart icon">
+                </a>
+                <a href="./login.html" class="site-header__action">
+                    <img src="./assets/icons/login.png" alt="login/logout icon">
+                </a>
             </div>
         </div>
     </header>
@@ -70,7 +74,11 @@
                 </div>
             </div>
 
-            <img src="./assets/images/hero.png" alt="Models wearing SHOP.CO clothing" class="hero__image">
+            <div class="hero__image-wrapper">
+                <img src="./assets/images/hero.png" alt="Models wearing SHOP.CO clothing" class="hero__image">
+                <img src="./assets/icons/starLarge.png" alt="" class="hero__star hero__star--top" aria-hidden="true">
+                <img src="./assets/icons/starSmall.png" alt="" class="hero__star hero__star--bottom" aria-hidden="true">
+            </div>
         </section>
 
         <section class="brands">
@@ -103,7 +111,7 @@
             <h2 class="section-heading">Browse By Dress Style</h2>
             <div class="dress-style__grid">
                 <article class="dress-style__item">
-                    <span class="dress-style__label">Casual</span>
+                    <!-- <span class="dress-style__label">Casual</span> -->
                     <img src="./assets/images/style-casual.png" alt="Casual style" class="dress-style__image">
                 </article>
                 <article class="dress-style__item">
@@ -115,7 +123,6 @@
                     <img src="./assets/images/style-party.png" alt="Party style" class="dress-style__image">
                 </article>
                 <article class="dress-style__item">
-                    <span class="dress-style__label">Gym</span>
                     <img src="./assets/images/style-gym.png" alt="Gym style" class="dress-style__image">
                 </article>
             </div>
@@ -161,7 +168,8 @@
         <div class="site-footer__newsletter">
             <h2 class="site-footer__newsletter-title">Stay Upto Date About Our Latest Offers</h2>
             <form class="site-footer__newsletter-form">
-                <input type="email" id="newsletter-email" class="site-footer__newsletter-input" placeholder="Enter your email address">
+                <input type="email" id="newsletter-email" class="site-footer__newsletter-input"
+                    placeholder="Enter your email address">
                 <button type="submit" class="btn">Subscribe to Newsletter</button>
             </form>
         </div>
@@ -226,9 +234,10 @@
 
     <script src="./js/storage.js" defer></script>
     <script src="./js/auth.js" defer></script>
-    <script src="./js/cart.js" defer></script>  
+    <script src="./js/cart.js" defer></script>
     <script src="./js/products.js" defer></script>
     <script src="./js/home.js" defer></script>
     <script src="./js/main.js" defer></script>
 </body>
+
 </html>

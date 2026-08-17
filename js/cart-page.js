@@ -83,12 +83,12 @@ function renderOrderSummary() {
 
     <form class="order-summary__coupon-form" id="coupon-form">
       <input type="text" id="coupon-input" class="order-summary__coupon-input" placeholder="Add promo code">
-      <button type="submit" class="btn btn--hero">Apply</button>
+      <button type="submit" class="btn btn--small btn--hero">Apply</button>
     </form>
 
     <p class="order-summary__coupon-message" id="coupon-message"></p>
 
-    <button type="button" class="btn btn--hero order-summary__checkout-button" id="checkout-button">
+    <button type="button" class="btn btn--small btn--hero order-summary__checkout-button" id="checkout-button">
       Go to Checkout →
     </button>
   `;
@@ -105,19 +105,47 @@ function renderOrderSummary() {
   document.getElementById("checkout-button").addEventListener("click", handleCheckout);
 }
 
+let pendingCheckoutSuccess = false; // tracks which flow triggered the modal
+
+function openModal(type, title, text) {
+  const icon = document.getElementById("modal-icon");
+  const modalTitle = document.getElementById("modal-title");
+  const modalText = document.getElementById("modal-text");
+
+  icon.textContent = type === "success" ? "✓" : "!";
+  icon.classList.toggle("modal__icon--error", type === "error");
+  modalTitle.textContent = title;
+  modalText.textContent = text;
+
+  pendingCheckoutSuccess = type === "success";
+
+  document.getElementById("checkout-modal").classList.add("modal--open");
+}
+
 function handleCheckout() {
   if (getCartWithProducts().length === 0) {
-    alert("Your cart is empty. Add a product before checking out.");
+    openModal(
+      "error",
+      "Cart is Empty",
+      "Please add at least one product before checking out."
+    );
     return;
   }
-  document.getElementById("checkout-modal").classList.add("modal--open");
+
+  openModal(
+    "success",
+    "Order Successful!",
+    "Your order has been placed successfully."
+  );
 }
 
 function closeCheckoutModal() {
   document.getElementById("checkout-modal").classList.remove("modal--open");
-  clearCart();
-  updateCartBadge();
-  renderCartPage();
+  if (pendingCheckoutSuccess) {
+    clearCart();
+    updateCartBadge();
+    renderCartPage();
+  }
 }
 
 function renderCartPage() {

@@ -10,7 +10,7 @@ function updateAuthLink() {
   if (!authLink) return;
 
   if (isLoggedIn()) {
-    authLink.textContent = "⏻"; // logotu icon
+    authLink.innerHTML = `<img src="./assets/icons/login.png" alt="Logout" class="site-header__action-icon">`;
     authLink.href = "#";
     authLink.addEventListener("click", function (event) {
       event.preventDefault();

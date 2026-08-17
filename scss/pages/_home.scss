@@ -1,11 +1,16 @@
 .hero {
   background-color: $color-background-light;
-  padding: 40px;
-  height: 80vh;
+  overflow: hidden; 
+  margin-bottom: 40px;
+
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   align-items: center;
   gap: 20px;
+}
+
+.hero__content {
+  padding: 40px;
 }
 
 .hero__title {
@@ -21,9 +26,33 @@
   margin-bottom: 30px;
 }
 
+.hero__image-wrapper {
+  position: relative;
+  height: 100%;
+}
+
 .hero__image {
+  display: block;
   width: 100%;
-  border-radius: $radius-medium;
+  height: 100%;
+  max-height: 560px;
+  object-fit: cover;
+  // no border-radius here — the parent .hero's overflow: hidden handles the rounded edge
+}
+
+.hero__star {
+  position: absolute;
+  z-index: 2;
+}
+
+.hero__star--top {
+  top: 4%;
+  right: 6%; // sits mostly on the background, just clipping the image's top-right corner
+}
+
+.hero__star--bottom {
+  bottom: 18%;
+  left: -2%; // sits mostly on the background, just past the image's left edge
 }
 
 .hero__stats {
@@ -118,9 +147,7 @@
 }
 
 .testimonials__header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+  @include flex-between;
   margin-bottom: 30px;
 }
 
@@ -150,7 +177,7 @@
 }
 
 .testimonials__stars {
-  color: #ffc633;
+  color: $color-orange-yellow;
   margin-bottom: 12px;
 }
 
@@ -167,6 +194,9 @@
 @media (max-width: 768px) {
   .hero {
     grid-template-columns: 1fr;
+  }
+
+  .hero__content {
     padding: 24px;
   }
 
@@ -174,8 +204,39 @@
     font-size: 32px;
   }
 
+  .hero__image {
+    max-height: 360px;
+  }
+
+  .hero__star--top {
+    right: 4%;
+    width: 26px;
+  }
+
+  .hero__star--bottom {
+    left: -3%;
+    width: 20px;
+  }
+
   .product-section__grid {
-    grid-template-columns: repeat(2, 1fr);
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    padding-bottom: 8px; 
+
+    scroll-snap-type: x mandatory; 
+    -webkit-overflow-scrolling: touch; 
+
+    scrollbar-width: none; 
+    &::-webkit-scrollbar {
+      display: none; 
+    }
+  }
+
+  .product-card {
+    flex: 0 0 auto; 
+    width: 65%;     
+    scroll-snap-align: start;
   }
 
   .dress-style__grid {

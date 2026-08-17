@@ -22,8 +22,7 @@
 }
 
 .product-card__rating {
-  display: flex;
-  align-items: center;
+  @include flex-align-center;
   gap: 6px;
   margin-bottom: 6px;
   font-size: 14px;
@@ -31,12 +30,11 @@
 }
 
 .product-card__stars {
-  color: #ffc633;
+  color: $color-orange-yellow;
 }
 
 .product-card__price-row {
-  display: flex;
-  align-items: center;
+  @include flex-align-center;
   gap: 10px;
 }
 
@@ -54,7 +52,7 @@
 .product-card__discount {
   padding: 2px 12px;
   border-radius: $radius-large;
-  background-color: #ffece9;
-  color: #ff3333;
+  background-color:$color-white-secondary;
+  color: $color-alert;
   font-size: 12px;
 }

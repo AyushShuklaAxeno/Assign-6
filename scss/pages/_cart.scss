@@ -47,7 +47,7 @@
 
 .cart-item__remove {
   background: transparent;
-  color: #ff3333;
+  color: $color-alert;
   font-size: 16px;
 }
 
@@ -57,9 +57,7 @@
 }
 
 .cart-item__footer {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+  @include flex-between;
   margin-top: 12px;
 }
 
@@ -68,8 +66,7 @@
 }
 
 .cart-item__quantity {
-  display: flex;
-  align-items: center;
+  @include flex-align-center;
   gap: 14px;
   padding: 8px 16px;
   border-radius: $radius-large;
@@ -89,6 +86,10 @@
 .cart-empty__text {
   color: $color-text-muted;
   margin-bottom: 20px;
+}
+.cart-page__heading {
+  text-align: left;
+  text-transform: uppercase;
 }
 
 .order-summary {
@@ -112,7 +113,7 @@
 }
 
 .order-summary__row--discount span:last-child {
-  color: #ff3333;
+  color: $color-alert;
 }
 
 .order-summary__row--total {
@@ -124,6 +125,12 @@
   font-size: 18px;
 }
 
+.order-summary__coupon-form .btn {
+  flex-shrink: 0;    
+  padding: 12px 20px;  
+  white-space: nowrap;
+}
+
 .order-summary__coupon-form {
   display: flex;
   gap: 10px;
@@ -132,6 +139,7 @@
 
 .order-summary__coupon-input {
   flex: 1;
+  min-width: 0; 
   padding: 12px 16px;
   border-radius: $radius-large;
   border: 1px solid $color-border;
@@ -157,7 +165,7 @@
   inset: 0;
   align-items: center;
   justify-content: center;
-  background-color: rgba(0, 0, 0, 0.5);
+  background-color:$color-black;
   z-index: 100;
 }
 
@@ -177,12 +185,10 @@
   width: 60px;
   height: 60px;
   border-radius: 50%;
-  background-color: #e8f8ee;
-  color: #1a9d4a;
+  background-color: $color-white-shade;
+  color: $color-light-green;
   font-size: 28px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  @include flex-center;
   margin: 0 auto 20px;
 }
 
@@ -195,6 +201,24 @@
 .modal__text {
   color: $color-text-muted;
   margin-bottom: 24px;
+}
+
+.modal__icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: $color-white-shade;
+  color: $color-light-green;
+  font-size: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+}
+
+.modal__icon--error {
+  background-color: $color-white-secondary;
+  color: $color-red-shade;
 }
 
 @media (max-width: 768px) {

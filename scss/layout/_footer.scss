@@ -21,9 +21,7 @@
   padding: 40px;
   margin: 3rem;
     
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+  @include flex-between;
   gap: 20px;
   flex-wrap: wrap;
 }
@@ -85,9 +83,7 @@
   border-radius: 50%;
   background-color: $color-black;
   color: $color-white;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  @include flex-center;
 }
 
 .site-footer__heading {
@@ -106,9 +102,7 @@
 }
 
 .site-footer__copyright-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+  @include flex-between;
   flex-wrap: wrap;
   gap: 10px;
 
@@ -127,6 +121,7 @@
     flex-direction: column;
     text-align: center;
     padding: 24px;
+    margin: 0rem;
   }
 
   .site-footer__newsletter-form {

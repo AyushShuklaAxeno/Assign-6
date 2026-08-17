@@ -38,7 +38,7 @@
 
             <div class="site-header__actions">
                 <a href="./cart.html" class="site-header__action">
-                    🛒 <span id="cart-count">0</span>
+                    <img src="./assets/icons/cart.png" alt="cart icon"> <span id="cart-count">0</span>
                 </a>
                 <a href="./login.html" class="site-header__action">◎</a>
             </div>
@@ -52,8 +52,7 @@
             <span class="breadcrumb__current">Cart</span>
         </nav>
 
-        <h1 class="section-heading" style="text-align: left; text-transform: uppercase;">Your Cart</h1>
-
+        <h1 class="section-heading cart-page__heading">Your Cart</h1>
         <section class="cart-layout">
             <div class="cart-items" id="cart-items"></div>
             <aside class="order-summary" id="order-summary"></aside>
@@ -63,10 +62,10 @@
 
     <div class="modal" id="checkout-modal">
         <div class="modal__box">
-            <div class="modal__icon">✓</div>
-            <h2 class="modal__title">Order Successful!</h2>
-            <p class="modal__text">Your order has been placed successfully.</p>
-            <button type="button" class="btn" id="checkout-modal-close">OK</button>
+            <div class="modal__icon" id="modal-icon">✓</div>
+            <h2 class="modal__title" id="modal-title">Order Successful!</h2>
+            <p class="modal__text" id="modal-text">Your order has been placed successfully.</p>
+            <button type="button" class="btn btn--hero" id="checkout-modal-close">OK</button>
         </div>
     </div>
 
@@ -74,7 +73,8 @@
         <div class="site-footer__newsletter">
             <h2 class="site-footer__newsletter-title">Stay Upto Date About Our Latest Offers</h2>
             <form class="site-footer__newsletter-form">
-                <input type="email" id="newsletter-email" class="site-footer__newsletter-input" placeholder="Enter your email address">
+                <input type="email" id="newsletter-email" class="site-footer__newsletter-input"
+                    placeholder="Enter your email address">
                 <button type="submit" class="btn">Subscribe to Newsletter</button>
             </form>
         </div>
@@ -144,4 +144,5 @@
     <script src="./js/cart-page.js" defer></script>
     <script src="./js/main.js" defer></script>
 </body>
+
 </html>

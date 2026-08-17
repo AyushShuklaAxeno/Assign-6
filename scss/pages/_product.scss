@@ -67,20 +67,18 @@
 }
 
 .product-info__rating {
-  display: flex;
-  align-items: center;
+  @include flex-align-center;
   gap: 10px;
   margin-bottom: 16px;
   color: $color-text-muted;
 }
 
 .product-info__stars {
-  color: #ffc633;
+  color: $color-orange-yellow;
 }
 
 .product-info__price-row {
-  display: flex;
-  align-items: center;
+  @include flex-align-center;
   gap: 12px;
   padding-bottom: 20px;
   border-bottom: 1px solid $color-border;
@@ -101,8 +99,8 @@
 .product-info__discount {
   padding: 2px 12px;
   border-radius: $radius-large;
-  background-color: #ffece9;
-  color: #ff3333;
+  background-color: $color-white-secondary;
+  color: $color-red-shade;
   font-size: 12px;
 }
 
@@ -165,8 +163,7 @@
 }
 
 .product-info__quantity {
-  display: flex;
-  align-items: center;
+  @include flex-align-center;
   gap: 16px;
   padding: 12px 20px;
   border-radius: $radius-large;
@@ -215,9 +212,7 @@
 }
 
 .reviews__header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+  @include flex-between;
   margin-bottom: 20px;
 }
 
@@ -240,7 +235,7 @@
 }
 
 .reviews__stars {
-  color: #ffc633;
+  color: $color-orange-yellow;
   margin-bottom: 12px;
 }
 

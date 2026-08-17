@@ -1,10 +1,11 @@
 .login {
+  min-height: 100vh;
+
   display: flex;
   align-items: center;
   justify-content: center;
 
-  min-height: calc(100vh - 200px);
-  padding: 70px 20px;
+  padding: 40px 20px;
 
   background-color: $color-background-light;
 }
@@ -12,34 +13,32 @@
 
 .login__card {
   width: 100%;
-  max-width: 420px;
+  max-width: 400px;
 
-  padding: 42px;
+  padding: 40px;
 
   background-color: $color-white;
 
-  border: 1px solid rgba(0, 0, 0, 0.04);
-  border-radius: $radius-large;
+  border: 1px solid $color-border;
+  border-radius: 12px;
 
-  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
 }
 
 
 .login__title {
   margin-bottom: 8px;
 
-  font-size: 30px;
-  font-weight: 800;
-  line-height: 1.1;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.2;
 
   text-align: center;
-  text-transform: uppercase;
-  letter-spacing: -0.5px;
 }
 
 
 .login__subtitle {
-  margin-bottom: 32px;
+  margin-bottom: 28px;
 
   color: $color-text-muted;
 
@@ -53,18 +52,24 @@
 .login__form-error {
   display: none;
 
-  margin-bottom: 18px;
-  padding: 12px 14px;
+  margin-bottom: 16px;
+  padding: 10px 12px;
 
-  border-radius: $radius-medium;
+  border-radius: 6px;
 
-  background-color: #fff1f1;
+  background-color: $color-white-shade2;
   color: $color-alert;
 
   font-size: 13px;
-  line-height: 1.4;
 
   text-align: center;
+}
+.login__error-text {
+  display: none;
+  color: $color-red-shade;
+  text-align: center;
+  margin-top: 12px;
+  font-size: 14px;
 }
 
 
@@ -73,43 +78,112 @@
 }
 
 
-.login__hint {
-  margin-top: 28px;
-  padding: 14px 16px;
+/* Form */
+
+.login form {
+  display: flex;
+  flex-direction: column;
+
+  gap: 20px;
+}
+
+
+.login .form__group {
+  display: flex;
+  flex-direction: column;
+
+  gap: 8px;
+}
+
+
+.login .form__label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+
+.login .form__input {
+  width: 100%;
+
+  padding: 12px 14px;
 
   border: 1px solid $color-border;
-  border-radius: $radius-medium;
+  border-radius: 6px;
 
-  background-color: $color-background-light;
+  background-color: $color-white;
+
+  font-size: 14px;
+
+  outline: none;
+
+}
+
+
+.login .form__input:focus {
+  border-color: $color-text;
+}
+
+
+.login .form__error {
+  color: $color-alert;
+
+  font-size: 12px;
+}
+
+
+.login .form__submit {
+  width: 100%;
+
+  margin-top: 4px;
+  padding: 13px 20px;
+
+  border: none;
+  border-radius: 6px;
+
+  background-color: $color-text;
+  color: $color-white;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+
+.login__hint {
+  margin-top: 24px;
 
   color: $color-text-muted;
 
   font-size: 12px;
-  line-height: 1.6;
+  line-height: 1.5;
 
   text-align: center;
-
-  strong {
-    color: $color-text;
-    font-weight: 600;
-  }
 }
 
+
+.login__hint strong {
+  color: $color-text;
+  font-weight: 600;
+}
+
+
+/* Mobile */
 
 @media (max-width: 480px) {
 
   .login {
-    padding: 40px 16px;
+    padding: 24px 16px;
   }
 
   .login__card {
     padding: 28px 22px;
 
-    border-radius: 16px;
+    border-radius: 10px;
   }
 
   .login__title {
-    font-size: 26px;
+    font-size: 24px;
   }
 
   .login__subtitle {

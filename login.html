@@ -4,150 +4,83 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>SHOP.CO — Login</title>
+
     <link rel="stylesheet" href="./scss/main.css">
 </head>
 
 <body class="login-page">
 
-    <div class="announcement-bar">
-        <p class="announcement-bar__text">
-            Sign up and get 20% off to your first order.
-            <a href="#" class="announcement-bar__link">Sign Up Now</a>
-        </p>
-        <button type="button" class="announcement-bar__close">×</button>
-    </div>
+    <main class="login">
 
-    <header class="site-header">
-        <div class="site-header__container site-container">
-            <button type="button" class="site-header__menu-button">☰</button>
+        <div class="login__card">
 
-            <a href="./index.html" class="site-header__logo">SHOP.CO</a>
+            <h1 class="login__title">Login</h1>
 
-            <nav class="site-header__navigation">
-                <a href="#" class="site-header__link">Shop</a>
-                <a href="#" class="site-header__link">On Sale</a>
-                <a href="#" class="site-header__link">New Arrivals</a>
-                <a href="#" class="site-header__link">Brands</a>
-            </nav>
+            <p class="login__subtitle">
+                Welcome back! Please enter your details.
+            </p>
 
-            <div class="site-header__search">
-                <span class="site-header__search-icon">⌕</span>
-                <input type="search" class="site-header__search-input" placeholder="Search for products...">
-            </div>
+            <p class="login__form-error" id="login-form-error"></p>
 
-            <div class="site-header__actions">
-                <a href="./cart.html" class="site-header__action">
-                    🛒 <span id="cart-count">0</span>
-                </a>
-                <a href="./login.html" class="site-header__action">◎</a>
-            </div>
-        </div>
-    </header>
+            <form id="login-form" novalidate>
 
-    <main class="main-page site-container">
+                <div class="form__group">
 
-        <section class="login">
-            <div class="login__card">
-                <h1 class="login__title">Login</h1>
-                <p class="login__subtitle">Welcome back! Please enter your details.</p>
+                    <label for="login-email" class="form__label">
+                        Email
+                    </label>
 
-                <p class="login__form-error" id="login-form-error"></p>
+                    <input type="email" id="login-email" class="form__input" placeholder="you@example.com" required>
 
-                <form id="login-form" novalidate>
-                    <div class="form__group">
-                        <label for="login-email" class="form__label">Email</label>
-                        <input type="email" id="login-email" required class="form__input" placeholder="you@example.com">
-                        <span class="form__error" id="login-email-error"></span>
-                    </div>
+                    <span class="form__error" id="login-email-error"></span>
 
-                    <div class="form__group">
-                        <label for="login-password" class="form__label">Password</label>
-                        <input type="password" id="login-password" class="form__input" required placeholder="••••••••">
-                        <span class="form__error" id="login-password-error"></span>
-                    </div>
+                </div>
 
-                    <button type="submit" class="btn form__submit">Login</button>
-                </form>
 
-                <p class="login__hint">
-                    Test credentials — Email: <strong>admin@example.com</strong> · Password: <strong>Admin@123</strong>
+                <div class="form__group">
+
+                    <label for="login-password" class="form__label">
+                        Password
+                    </label>
+
+                    <input type="password" id="login-password" class="form__input" placeholder="Enter your password"
+                        required>
+
+                    <span class="form__error" id="login-password-error"></span>
+
+                </div>
+
+
+                <button type="submit" class="btn form__submit">
+                    Login
+                </button>
+
+                <p id="login-error-text">
+                    Incorrect email or password. Please try again.
                 </p>
-            </div>
-        </section>
+
+            </form>
+
+
+            <p class="login__hint">
+                Test credentials —
+                <strong>admin@example.com</strong>
+                ·
+                <strong>Admin@123</strong>
+            </p>
+
+        </div>
 
     </main>
 
-    <footer class="site-footer site-container">
-        <div class="site-footer__newsletter">
-            <h2 class="site-footer__newsletter-title">Stay Upto Date About Our Latest Offers</h2>
-            <form class="site-footer__newsletter-form">
-                <input type="email" id="newsletter-email" class="site-footer__newsletter-input" placeholder="Enter your email address">
-                <button type="submit" class="btn">Subscribe to Newsletter</button>
-            </form>
-        </div>
-
-        <div class="site-footer__bottom">
-            <div class="site-footer__brand">
-                <span class="site-footer__logo">SHOP.CO</span>
-                <p class="site-footer__description">
-                    We have clothes that suit your style and which you're proud to wear. From women to men.
-                </p>
-                <div class="site-footer__socials">
-                    <a href="#" class="site-footer__social-link">X</a>
-                    <a href="#" class="site-footer__social-link">f</a>
-                    <a href="#" class="site-footer__social-link">ig</a>
-                </div>
-            </div>
-
-            <nav>
-                <h3 class="site-footer__heading">Company</h3>
-                <a href="#" class="site-footer__link">About</a>
-                <a href="#" class="site-footer__link">Features</a>
-                <a href="#" class="site-footer__link">Works</a>
-                <a href="#" class="site-footer__link">Career</a>
-            </nav>
-
-            <nav>
-                <h3 class="site-footer__heading">Help</h3>
-                <a href="#" class="site-footer__link">Customer Support</a>
-                <a href="#" class="site-footer__link">Delivery Details</a>
-                <a href="#" class="site-footer__link">Terms &amp; Conditions</a>
-                <a href="#" class="site-footer__link">Privacy Policy</a>
-            </nav>
-
-            <nav>
-                <h3 class="site-footer__heading">FAQ</h3>
-                <a href="#" class="site-footer__link">Account</a>
-                <a href="#" class="site-footer__link">Manage Deliveries</a>
-                <a href="#" class="site-footer__link">Orders</a>
-                <a href="#" class="site-footer__link">Payments</a>
-            </nav>
-
-            <nav>
-                <h3 class="site-footer__heading">Resources</h3>
-                <a href="#" class="site-footer__link">Free eBooks</a>
-                <a href="#" class="site-footer__link">Development Tutorial</a>
-                <a href="#" class="site-footer__link">How to - Blog</a>
-                <a href="#" class="site-footer__link">Youtube Playlist</a>
-            </nav>
-        </div>
-
-        <div class="site-footer__copyright-row">
-            <p>Shop.co © 2000-2023, All Rights Reserved</p>
-            <div class="site-footer__payments">
-                <img src="./assets/icons/Badge.png" alt="Visa">
-                <img src="./assets/icons/Badge (1).png" alt="MasterCard">
-                <img src="./assets/icons/Badge (2).png" alt="Paypal">
-                <img src="./assets/icons/Badge (3).png" alt="Apple pay">
-                <img src="./assets/icons/Badge (4).png" alt="Google pay">
-            </div>
-        </div>
-    </footer>
 
     <script src="./js/storage.js" defer></script>
     <script src="./js/auth.js" defer></script>
     <script src="./js/login.js" defer></script>
     <script src="./js/main.js" defer></script>
+
 </body>
+
 </html>

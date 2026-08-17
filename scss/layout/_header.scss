@@ -3,8 +3,7 @@
 }
 
 .site-header__container {
-  display: flex;
-  align-items: center;
+  @include flex-align-center;
   gap: 30px;
 
   min-height: 80px;
@@ -24,8 +23,7 @@
 }
 
 .site-header__navigation {
-  display: flex;
-  align-items: center;
+  @include flex-align-center;
   gap: 24px;
 }
 
@@ -34,8 +32,7 @@
 }
 
 .site-header__search {
-  display: flex;
-  align-items: center;
+  @include flex-align-center;
   gap: 10px;
 
   flex: 1;
@@ -62,14 +59,12 @@
 }
 
 .site-header__actions {
-  display: flex;
-  align-items: center;
+  @include flex-align-center;
   gap: 20px;
 }
 
 .site-header__action {
-  display: flex;
-  align-items: center;
+  @include flex-align-center;
   gap: 4px;
   font-size: 20px;
 }
@@ -79,9 +74,7 @@
 
   min-height: 30px;
 
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  @include flex-center;
 
   padding: 6px 40px;
 
@@ -119,7 +112,8 @@
 
     padding-inline: 35px;
 
-    font-size: 9px;
+    // font-size: 9px;
+    font-size: clamp(9px, 2.5vw, 11px);
 
     &__close {
       right: 12px;
