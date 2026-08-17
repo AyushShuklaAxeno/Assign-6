@@ -10,7 +10,7 @@ function updateAuthLink() {
   if (!authLink) return;
 
   if (isLoggedIn()) {
-    authLink.textContent = "⏻"; // logout icon
+    authLink.textContent = "⏻"; // logotu icon
     authLink.href = "#";
     authLink.addEventListener("click", function (event) {
       event.preventDefault();
@@ -21,7 +21,6 @@ function updateAuthLink() {
 }
 
 document.addEventListener("DOMContentLoaded", function () {
-  // Close the announcement bar
   const closeButton = document.querySelector(".announcement-bar__close");
   const announcementBar = document.querySelector(".announcement-bar");
 
@@ -31,7 +30,6 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
-  // Toggle mobile navigation
   const menuButton = document.querySelector(".site-header__menu-button");
   const navigation = document.querySelector(".site-header__navigation");
 
@@ -41,7 +39,6 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
-  // Keep header state in sync with localStorage on every page load
   updateCartBadge();
   updateAuthLink();
 });
