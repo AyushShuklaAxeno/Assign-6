@@ -62,7 +62,8 @@ body {
 .site-container {
   width: min(100%, 1440px);
   margin-inline: auto;
-  padding: 1.8rem;
+  padding-left: 1.8rem;
+  padding-right: 1.8rem;
 }
 
 .section-heading {
@@ -455,7 +456,6 @@ body {
 .hero {
   background-color: #f2f2f2;
   overflow: hidden;
-  margin-bottom: 40px;
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   align-items: center;
@@ -563,14 +563,15 @@ body {
 .dress-style {
   background-color: #f2f2f2;
   border-radius: 30px;
-  padding: 2rem;
+  padding: clamp(1.5rem, 4vw, 2.5rem);
   margin-bottom: 60px;
+  width: 96%;
 }
 
 .dress-style__grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  grid-template-rows: 200px 260px;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-rows: repeat(2, 260px);
   gap: 20px;
 }
 
@@ -581,17 +582,36 @@ body {
   background-color: #ffffff;
 }
 
+.dress-style__item--casual {
+  grid-column: span 2;
+}
+
+.dress-style__item--formal {
+  grid-column: span 3;
+}
+
+.dress-style__item--party {
+  grid-column: span 3;
+}
+
+.dress-style__item--gym {
+  grid-column: span 2;
+}
+
 .dress-style__image {
   width: 100%;
   height: 100%;
   -o-object-fit: cover;
      object-fit: cover;
+  -o-object-position: top center;
+     object-position: top center;
 }
 
 .dress-style__label {
   position: absolute;
   top: 20px;
   left: 20px;
+  z-index: 2;
   font-size: 20px;
   font-weight: 600;
 }
@@ -687,7 +707,12 @@ body {
   }
   .dress-style__grid {
     grid-template-columns: 1fr;
-    grid-template-rows: auto;
+  }
+  .dress-style__item--casual,
+  .dress-style__item--formal,
+  .dress-style__item--party,
+  .dress-style__item--gym {
+    grid-column: span 1;
   }
   .testimonials__list {
     grid-template-columns: 1fr;
@@ -1272,30 +1297,14 @@ body {
   text-align: center;
 }
 
-.login__form-error {
-  display: none;
-  margin-bottom: 16px;
-  padding: 10px 12px;
-  border-radius: 6px;
-  background-color: #fff1f1;
-  color: red;
-  font-size: 13px;
-  text-align: center;
-}
-
 .login__error-text {
   display: none;
-  color: #ff3333;
+  color: red;
   text-align: center;
   margin-top: 12px;
   font-size: 14px;
 }
 
-.login__form-error--visible {
-  display: block;
-}
-
-/* Form */
 .login form {
   display: flex;
   flex-direction: column;
@@ -1358,7 +1367,10 @@ body {
   font-weight: 600;
 }
 
-/* Mobile */
+.login__error-text--visible {
+  display: block;
+}
+
 @media (max-width: 480px) {
   .login {
     padding: 24px 16px;

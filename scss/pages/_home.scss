@@ -1,7 +1,7 @@
 .hero {
   background-color: $color-background-light;
   overflow: hidden; 
-  margin-bottom: 40px;
+  // margin-bottom: 40px;
 
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -110,14 +110,17 @@
 .dress-style {
   background-color: $color-background-light;
   border-radius: $radius-large;
-  padding: 2rem;
+  // padding: 2rem;
+  padding: clamp(1.5rem, 4vw, 2.5rem);
   margin-bottom: 60px;
+  width: 96%;           // shrinks the box itself, relative to its parent — this creates the outer gap
+  // margin-inline: auto;
 }
 
 .dress-style__grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  grid-template-rows: 200px 260px;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-rows: repeat(2, 260px);
   gap: 20px;
 }
 
@@ -128,16 +131,34 @@
   background-color: $color-white;
 }
 
+.dress-style__item--casual {
+  grid-column: span 2;
+}
+
+.dress-style__item--formal {
+  grid-column: span 3;
+}
+
+.dress-style__item--party {
+  grid-column: span 3;
+}
+
+.dress-style__item--gym {
+  grid-column: span 2;
+}
+
 .dress-style__image {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: top center;
 }
 
 .dress-style__label {
   position: absolute;
   top: 20px;
   left: 20px;
+  z-index: 2;
   font-size: 20px;
   font-weight: 600;
 }
@@ -241,7 +262,13 @@
 
   .dress-style__grid {
     grid-template-columns: 1fr;
-    grid-template-rows: auto;
+  }
+
+  .dress-style__item--casual,
+  .dress-style__item--formal,
+  .dress-style__item--party,
+  .dress-style__item--gym {
+    grid-column: span 1; 
   }
 
   .testimonials__list {

@@ -22,47 +22,27 @@
                 Welcome back! Please enter your details.
             </p>
 
-            <p class="login__form-error" id="login-form-error"></p>
-
             <form id="login-form" novalidate>
 
                 <div class="form__group">
-
-                    <label for="login-email" class="form__label">
-                        Email
-                    </label>
-
+                    <label for="login-email" class="form__label">Email</label>
                     <input type="email" id="login-email" class="form__input" placeholder="you@example.com" required>
-
                     <span class="form__error" id="login-email-error"></span>
-
                 </div>
-
 
                 <div class="form__group">
-
-                    <label for="login-password" class="form__label">
-                        Password
-                    </label>
-
-                    <input type="password" id="login-password" class="form__input" placeholder="Enter your password"
-                        required>
-
+                    <label for="login-password" class="form__label">Password</label>
+                    <input type="password" id="login-password" class="form__input" placeholder="Enter your password" required>
                     <span class="form__error" id="login-password-error"></span>
-
                 </div>
 
+                <button type="submit" class="btn form__submit">Login</button>
 
-                <button type="submit" class="btn form__submit">
-                    Login
-                </button>
-
-                <p id="login-error-text">
+                <p id="login-error-text" class="login__error-text">
                     Incorrect email or password. Please try again.
                 </p>
 
             </form>
-
 
             <p class="login__hint">
                 Test credentials —
@@ -75,12 +55,10 @@
 
     </main>
 
-
     <script src="./js/storage.js" defer></script>
     <script src="./js/auth.js" defer></script>
     <script src="./js/login.js" defer></script>
     <script src="./js/main.js" defer></script>
 
 </body>
-
 </html>

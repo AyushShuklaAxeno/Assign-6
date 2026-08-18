@@ -18,7 +18,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const email = document.getElementById("login-email").value.trim();
     const password = document.getElementById("login-password").value;
 
-    errorText.style.display = "none";
+    errorText.classList.remove("login__error-text--visible");
 
     if (!email || !password) {
       return;
@@ -29,8 +29,8 @@ document.addEventListener("DOMContentLoaded", function () {
     if (success) {
       window.location.href = getRedirectTarget();
     } else {
-      console.log("invalid creadentials");
-      errorText.style.display = "block";
+      console.log("Invalid Credentials");
+      errorText.classList.add("login__error-text--visible");
     }
   });
 });
